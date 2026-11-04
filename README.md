@@ -1,40 +1,29 @@
-# Hi, I'm Andrew Badie
+# Hi, I'm Andrew Badie 👋
 
-I'm a Computer Engineering student at Toronto Metropolitan University specializing in Software Engineering and graduating in April 2027.
+**New-grad Software Engineer (April 2027) · Android & Backend · Toronto, ON**
 
-I recently completed a 16-month Software Engineering Co-op with Environment and Climate Change Canada, where I worked on the WeatherCAN Android application using Kotlin, Jetpack Compose, Room, Retrofit, and OkHttp. My work included Android modernization, Message Center development, automated testing, accessibility improvements, and internal regression-testing tools.
+I'm a Computer Engineering student at Toronto Metropolitan University (Software Engineering option), looking for new-grad software engineering roles in Canada: Android/mobile, backend, or general software development.
 
-I also enjoy building practical automation and software projects outside of work, especially projects involving APIs, backend logic, mobile development, and data synchronization.
+- 📱 **16-month co-op at Environment and Climate Change Canada**: helped modernize the **WeatherCAN** Android app (1.1M+ users), migrating Java to Kotlin, building the in-app Message Center in Jetpack Compose (ViewModel, repository, Room, Retrofit/OkHttp), and shipping accessible, bilingual (EN/FR) screens with unit-tested data layers.
+- ⚙️ **Outside work** I build practical automation and backend projects, such as a Python sync that has kept an organization's 1,200+ event calendar current across 2,100+ scheduled GitHub Actions runs.
+- 🔧 **Currently** designing an embedded pedestrian-detecting streetlight on an STM32 for my capstone.
 
-## Featured Projects
+## Featured projects
 
-### [Event Calendar Automation](https://github.com/Andrew-Badie/event-calendar-automation)
-Python integration between CCB/Pushpay and Google Calendar using OAuth 2.0, XML parsing, recurrence conversion, and source-ID matching. The public repository is sanitized; the original scheduled deployment uses private configuration.
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Event Calendar Automation**](https://github.com/Andrew-Badie/event-calendar-automation) | Syncs CCB/Pushpay events into Google Calendar with idempotent reconciliation and recurrence-to-RRULE conversion; pytest suite + CI | Python, Google Calendar API, OAuth 2.0, GitHub Actions |
+| [**Appointment Booking System**](https://github.com/Andrew-Badie/appointment-booking-system) | Microservices (search, booking, confirmation) with per-service MySQL databases and KubeMQ events; one-command Docker Compose stack and end-to-end CI | Java, JSP/Servlets, MySQL, Docker, Kubernetes, KubeMQ |
+| [**GPP3O Course Website**](https://github.com/Andrew-Badie/GPP3O_Course_Website) | Course site delivered for a real Grade 11 class of 15 students, with calendar and interactive leadership quiz | JavaScript, HTML, CSS |
+| [**JavaFX Bank Application**](https://github.com/Andrew-Badie/Object_Oriented_Bank_Application) | Desktop banking app with manager/customer roles, tiered accounts and file persistence | Java, JavaFX, Maven |
 
-### [Appointment Booking System](https://github.com/Andrew-Badie/appointment-booking-system)
-Java coursework with a JSP/Servlet frontend, search, booking, confirmation, three MySQL databases, and KubeMQ messaging. Originally deployed with Docker and Kubernetes; the public repository now includes a source-built Compose environment, CI, and integration checks while preserving the original course implementation and documenting later recovery work separately.
+## Tech
 
-### [GPP3O Course Website](https://github.com/Andrew-Badie/GPP3O_Course_Website)
-JavaScript, HTML, and CSS website delivered for an Ontario Grade 11 Leadership and Peer Support course and used by a class of 15 students. Includes course resources, a calendar, and an interactive leadership quiz.
-
-### [Dragon Repeller RPG](https://github.com/Andrew-Badie/Dragon-Repeller-RPG)
-JavaScript learning project based on freeCodeCamp's RPG curriculum, featuring turn-based combat, enemy encounters, inventory and weapon upgrades, health management, and XP/gold progression.
-
-### [Object-Oriented Bank Application](https://github.com/Andrew-Badie/Object_Oriented_Bank_Application)
-JavaFX desktop application demonstrating object-oriented design, manager/customer roles, account operations, transaction rules, and file-based persistence.
-
-## Technologies
-
-**Languages:** Kotlin, Python, Java, SQL, JavaScript, PHP, C  
-**Android:** Jetpack Compose, Android SDK, Room, Retrofit, OkHttp  
-**Tools:** Git, GitHub, GitHub Actions, Android Studio, Linux/Unix, Azure DevOps, Jira  
-**Other:** REST APIs, OAuth 2.0, XML
-
-## What I'm Interested In
-
-I'm seeking new-grad software engineering opportunities in Canada, particularly Android/mobile, backend, and general software development.
+**Languages:** Kotlin · Java · Python · SQL · C · JavaScript · PHP  
+**Android:** Jetpack Compose · Android SDK · Room · Retrofit · OkHttp  
+**Backend & DevOps:** REST APIs · OAuth 2.0 · MySQL · Docker · Kubernetes · GitHub Actions · Maven  
+**Tools:** Git · Android Studio · Linux/Unix · Azure DevOps · Jira
 
 ## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/andrew-badie)
-- Email: andrewbadie22@gmail.com
+[LinkedIn](https://www.linkedin.com/in/andrew-badie) · andrewbadie22@gmail.com
