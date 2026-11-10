@@ -1,14 +1,21 @@
 # Hi, I'm Andrew Badie 👋
 
-**New-grad Software Engineer (April 2027) · Android & Backend · Toronto, ON**
+**New-grad Computer Engineer (April 2027) · Embedded/Firmware & Software · Toronto, ON**
 
-I'm a Computer Engineering student at Toronto Metropolitan University (Software Engineering option), looking for new-grad software engineering roles in Canada: Android/mobile, backend, or general software development.
+I'm a Computer Engineering student at Toronto Metropolitan University (Software Engineering option), looking for new-grad roles in Canada in **embedded systems and firmware** as well as **software engineering** (Android, backend).
 
-- 📱 **16-month co-op at Environment and Climate Change Canada**: helped modernize the **WeatherCAN** Android app (1.1M+ users), migrating Java to Kotlin, building the in-app Message Center in Jetpack Compose (ViewModel, repository, Room, Retrofit/OkHttp), and shipping accessible, bilingual (EN/FR) screens with unit-tested data layers.
-- ⚙️ **Outside work** I build practical automation and backend projects, such as a Python sync that has kept an organization's 1,200+ event calendar current across 2,100+ scheduled GitHub Actions runs.
-- 🔧 **Currently** designing an embedded pedestrian-detecting streetlight on an STM32 for my capstone.
+- 🔧 **Embedded:** designing the lighting subsystem of a pedestrian-detecting streetlight on an STM32 for my capstone (LED driver selection, PWM dimming, control state machine), and building an RTOS-based media center on an ARM Cortex-M3.
+- 📱 **16-month co-op at Environment and Climate Change Canada:** helped modernize the **WeatherCAN** Android app (1.1M+ users), migrating Java to Kotlin, building the in-app Message Center in Jetpack Compose (ViewModel, repository, Room, Retrofit/OkHttp), and shipping accessible, bilingual (EN/FR) screens with unit-tested data layers.
+- ⚙️ **Automation:** a Python sync that has kept an organization's 1,200+ event calendar current across 2,100+ scheduled GitHub Actions runs.
 
-## Featured projects
+## Embedded projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Adaptive Streetlight**](https://github.com/Andrew-Badie/adaptive-streetlight) | Capstone: a thermal-camera streetlight that fades up only when a person is near. I own the lighting subsystem: constant-current LED driver selection, STM32 timer PWM dimming, and the control state machine | C, STM32 (NUCLEO-H753ZI), HAL, STM32CubeIDE |
+| [**MCB1700 Media Center**](https://github.com/Andrew-Badie/mcb1700-media-center) | Multi-threaded photo gallery, USB audio player and games on an RTOS, with write-ups of the labs behind it: bit-banding, round-robin and pre-emptive scheduling, virtual timers, priority inversion | C, ARM Cortex-M3 (LPC1768), Keil RTX, Keil µVision |
+
+## Software projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
@@ -19,10 +26,11 @@ I'm a Computer Engineering student at Toronto Metropolitan University (Software 
 
 ## Tech
 
-**Languages:** Kotlin · Java · Python · SQL · C · JavaScript · PHP  
+**Embedded:** C · ARM Cortex-M (STM32, LPC1768) · STM32CubeIDE / HAL · Keil µVision · RTX RTOS · PWM/timers · FPGA  
+**Languages:** C · Python · Kotlin · Java · SQL · JavaScript · PHP  
 **Android:** Jetpack Compose · Android SDK · Room · Retrofit · OkHttp  
 **Backend & DevOps:** REST APIs · MySQL · Docker · Kubernetes · GitHub Actions · Maven  
-**Tools:** Git · Android Studio · Linux/Unix · Azure DevOps · Jira
+**Tools:** Git · Linux/Unix · Android Studio · Azure DevOps · Jira
 
 ## Connect
 
