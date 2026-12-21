@@ -1,37 +1,40 @@
 # Hi, I'm Andrew Badie 👋
 
-**New-grad Computer Engineer (April 2027) · Embedded/Firmware & Software · Toronto, ON**
+**Computer Engineering student at Toronto Metropolitan University · Expected graduation: April 2027 · Toronto, ON**
 
-I'm a Computer Engineering student at Toronto Metropolitan University (Software Engineering option), looking for new-grad roles in Canada in **embedded systems and firmware** as well as **software engineering** (Android, backend).
+I'm pursuing new-graduate software engineering, Android development, and embedded/firmware opportunities. My background combines 16 months of professional Android development experience with hands-on projects in networking, backend systems, automation, and embedded software.
 
-- 🔧 **Embedded:** designing the lighting subsystem of a pedestrian-detecting streetlight on an STM32 for my capstone (LED driver selection, PWM dimming, control state machine), and building an RTOS-based media center on an ARM Cortex-M3.
-- 📱 **16-month co-op at Environment and Climate Change Canada:** helped modernize the **WeatherCAN** Android app (1.1M+ users), migrating Java to Kotlin, building the in-app Message Center in Jetpack Compose (ViewModel, repository, Room, Retrofit/OkHttp), and shipping accessible, bilingual (EN/FR) screens with unit-tested data layers.
-- ⚙️ **Automation:** a Python sync that has kept an organization's 1,200+ event calendar current across 2,100+ scheduled GitHub Actions runs.
+## Professional experience
 
-## Embedded projects
+**Environment and Climate Change Canada (ECCC) — Android Software Development Co-op (16 months)**
 
-| Project | What it is | Stack |
+- Helped modernize WeatherCAN, an Android application serving 1.1M+ users, by migrating Java components to Kotlin and building features with Jetpack Compose.
+- Developed a four-screen Message Center across Compose UI, ViewModels, repositories, API services, data mapping, and Room database layers.
+- Integrated REST APIs with Retrofit and OkHttp, contributed accessibility and English/French localization, wrote unit tests, and extended internal validation tools.
+
+## Selected projects
+
+| Project | Highlights | Technologies |
 | --- | --- | --- |
-| [**Adaptive Streetlight**](https://github.com/Andrew-Badie/adaptive-streetlight) | Capstone: a thermal-camera streetlight that fades up only when a person is near. I own the lighting subsystem: constant-current LED driver selection, STM32 timer PWM dimming, and the control state machine | C, STM32 (NUCLEO-H753ZI), HAL, STM32CubeIDE |
-| [**MCB1700 Media Center**](https://github.com/Andrew-Badie/mcb1700-media-center) | Multi-threaded photo gallery, USB audio player and games on an RTOS, with write-ups of the labs behind it: bit-banding, round-robin and pre-emptive scheduling, virtual timers, priority inversion | C, ARM Cortex-M3 (LPC1768), Keil RTX, Keil µVision |
+| [Event Calendar Automation](https://github.com/Andrew-Badie/event-calendar-automation) | Syncs 1,200+ events to Google Calendar with idempotent reconciliation, recurrence conversion, and 2,100+ scheduled workflow runs. | Python, Google Calendar API, GitHub Actions |
+| [Appointment Booking System](https://github.com/Andrew-Badie/appointment-booking-system) | Microservices with per-service MySQL databases and KubeMQ events; Docker Compose and end-to-end CI. | Java, JSP/Servlets, MySQL, Docker, Kubernetes |
+| [Ski & Snowboard Rental Management](https://github.com/Andrew-Badie/SkiManagement) | Collaborative Android application; my commits cover Room, DAOs, repositories, registration/login, rental workflows and ViewModel changes. | Kotlin, Jetpack Compose, Room, SQLite, MVVM |
+| [Peer-to-Peer File Sharing](https://github.com/Andrew-Badie/p2p-file-sharing) | Hybrid UDP content discovery and TCP peer transfers, I/O multiplexing with select(), dynamic ports and automatic re-registration. | C, Linux, TCP/UDP sockets |
+| [RTOS-Based Media Center](https://github.com/Andrew-Badie/mcb1700-media-center) | Joystick-controlled photo gallery, USB audio playback and synchronized game threads on an ARM Cortex-M3. | C, LPC1768, Keil RTX, Keil µVision |
+| [Adaptive Streetlight](https://github.com/Andrew-Badie/adaptive-streetlight) | In-progress team capstone for pedestrian detection; my focus is the lighting subsystem, PWM dimming and control logic. | C, STM32, HAL, STM32CubeIDE |
 
-## Software projects
+Other work: [GPP3O Course Website](https://github.com/Andrew-Badie/GPP3O_Course_Website) · [JavaFX Bank Application](https://github.com/Andrew-Badie/Object_Oriented_Bank_Application)
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [**Event Calendar Automation**](https://github.com/Andrew-Badie/event-calendar-automation) | Syncs CCB/Pushpay events into Google Calendar with idempotent reconciliation and recurrence-to-RRULE conversion; pytest suite + CI | Python, Google Calendar API, GitHub Actions |
-| [**Appointment Booking System**](https://github.com/Andrew-Badie/appointment-booking-system) | Microservices (search, booking, confirmation) with per-service MySQL databases and KubeMQ events; one-command Docker Compose stack and end-to-end CI | Java, JSP/Servlets, MySQL, Docker, Kubernetes, KubeMQ |
-| [**GPP3O Course Website**](https://github.com/Andrew-Badie/GPP3O_Course_Website) | Course site delivered for a real Grade 11 class of 15 students, with calendar and interactive leadership quiz | JavaScript, HTML, CSS |
-| [**JavaFX Bank Application**](https://github.com/Andrew-Badie/Object_Oriented_Bank_Application) | Desktop banking app with manager/customer roles, tiered accounts and file persistence | Java, JavaFX, Maven |
+## Technical skills
 
-## Tech
-
-**Embedded:** C · ARM Cortex-M (STM32, LPC1768) · STM32CubeIDE / HAL · Keil µVision · RTX RTOS · PWM/timers · FPGA  
-**Languages:** C · Python · Kotlin · Java · SQL · JavaScript · PHP  
-**Android:** Jetpack Compose · Android SDK · Room · Retrofit · OkHttp  
-**Backend & DevOps:** REST APIs · MySQL · Docker · Kubernetes · GitHub Actions · Maven  
-**Tools:** Git · Linux/Unix · Android Studio · Azure DevOps · Jira
+- **Languages:** Kotlin, Java, Python, C, SQL, JavaScript, PHP
+- **Android:** Jetpack Compose, Android SDK, MVVM, Room, Retrofit, OkHttp
+- **Backend & DevOps:** REST APIs, MySQL, Docker, Kubernetes, GitHub Actions, Maven
+- **Systems & embedded:** TCP/UDP sockets, Linux/Unix, ARM Cortex-M, STM32, Keil RTX RTOS, PWM/timers, FPGA
+- **Tools:** Git, Android Studio, STM32CubeIDE, Keil µVision, Azure DevOps, Jira
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/andrew-badie) · andrewbadie22@gmail.com
+[LinkedIn](https://www.linkedin.com/in/andrew-badie) · [Email](mailto:andrewbadie22@gmail.com)
+
+Available for new-graduate opportunities following April 2027 graduation.
