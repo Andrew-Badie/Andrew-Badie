@@ -16,7 +16,7 @@ I'm pursuing new-graduate software engineering, Android development, and embedde
 
 | Project | Highlights | Technologies |
 | --- | --- | --- |
-| [Event Calendar Automation](https://github.com/Andrew-Badie/event-calendar-automation) | Previously deployed Python integration that synchronized 1,200+ event records to Google Calendar across 2,100+ historical scheduled workflow runs; no longer live. | Python, Google Calendar API, GitHub Actions |
+| [Event Calendar Automation](https://github.com/Andrew-Badie/event-calendar-automation) | Previously deployed Python integration that synchronized CCB/Pushpay event records with Google Calendar on a schedule; no longer live. | Python, Google Calendar API, GitHub Actions |
 | [Appointment Booking System](https://github.com/Andrew-Badie/appointment-booking-system) | Microservices with per-service MySQL databases and KubeMQ events; Docker Compose and end-to-end CI. | Java, JSP/Servlets, MySQL, Docker, Kubernetes |
 | [Ski & Snowboard Rental Management](https://github.com/Andrew-Badie/SkiManagement) | Collaborative Android application; my commits cover Room, DAOs, repositories, registration/login, rental workflows and ViewModel changes. | Kotlin, Jetpack Compose, Room, SQLite, MVVM |
 | [Peer-to-Peer File Sharing](https://github.com/Andrew-Badie/p2p-file-sharing) | Hybrid UDP content discovery and TCP peer transfers, I/O multiplexing with select(), dynamic ports and automatic re-registration. | C, Linux, TCP/UDP sockets |
